@@ -21,6 +21,17 @@
   li { background: var(--card); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
   footer { color: var(--muted); font-size: 14px; text-align: center; padding: 0 16px 32px; }
   a { color: var(--accent); }
+  .test { background: var(--card); border: 1px solid #2a3b66; border-radius: 18px; padding: 24px 20px; margin: 28px auto 0;
+          max-width: 560px; text-align: left; }
+  .test h2 { margin: 0 0 6px; font-size: 26px; }
+  .test p { margin: 0 0 14px; }
+  .step { margin: 18px 0 0; }
+  .step b { color: var(--hot); }
+  .btn { display: block; margin-top: 8px; padding: 14px 16px; border-radius: 12px; background: var(--accent); color: #06202a;
+         font-weight: 700; text-align: center; text-decoration: none; }
+  .btn:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
+  .note { color: var(--muted); font-size: 15px; }
+  .test .note { margin: 18px 0 0; }
 </style>
 </head>
 <body>
@@ -28,7 +39,22 @@
 <img class="icon" src="icon.png" alt="Server-Tycoon App-Icon">
 <h1>Server-Tycoon</h1>
 <p class="claim">Vom Raspberry Pi im Keller bis zum Rechenzentrum.</p>
-<p class="status">Bald für Android und iOS</p>
+<p class="status">Jetzt auf Android testen, bald für alle</p>
+<section class="test" id="test">
+  <h2>Spiel jetzt schon mit</h2>
+  <p>Server-Tycoon ist noch nicht im Play Store zu finden. Als Tester kannst du es trotzdem schon kostenlos spielen.
+     Du brauchst ein Android-Handy und dein Google-Konto.</p>
+  <div class="step"><b>1.</b> Tritt der Testgruppe bei („Gruppe beitreten“).
+    <a class="btn" href="https://groups.google.com/g/servertycoon-test">Testgruppe öffnen</a></div>
+  <div class="step"><b>2.</b> Nimm am Test teil („Tester werden“), mit demselben Google-Konto.
+    <a class="btn" href="https://play.google.com/apps/testing/com.servertycoon.game">Am Test teilnehmen</a></div>
+  <div class="step"><b>3.</b> Installiere das Spiel. Klappt es nicht sofort, warte ein paar Minuten.
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.servertycoon.game">Im Play Store installieren</a></div>
+  <p class="note"><b>Bitte bleib mindestens 14 Tage dabei.</b> Google verlangt das, bevor das Spiel für alle erscheinen darf.</p>
+  <p class="note">Klappt die Google-Anmeldung in der TikTok-App nicht? Dann öffne servertycoon.github.io in Chrome.</p>
+  <p class="note">Als Betreiber der Gruppe sehe ich die E-Mail-Adresse, mit der du beitrittst. Ich nutze sie nur für diesen
+     Test. Du kannst die Gruppe jederzeit verlassen. iPhone: noch kein Test möglich.</p>
+</section>
 <ul>
   <li>🖥️ Hardware kaufen, die passiv Uptime-Credits verdient</li>
   <li>❄️ Kühlung, Strom, Netzwerk und Firewall ausbauen</li>
